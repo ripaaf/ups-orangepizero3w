@@ -634,6 +634,14 @@
       {
         "netclass": "Default",
         "pattern": "GND"
+      },
+      {
+        "netclass": "ANALOG_SENSE",
+        "pattern": "/TS_SENSE"
+      },
+      {
+        "netclass": "ANALOG_SENSE",
+        "pattern": "/TS_BYPASS"
       }
     ]
   },

@@ -1,5 +1,10 @@
 # OPI3W UPS — Rev B
 
+Technical notes for the design. For an overview, pictures, build steps and usage see the
+[main README](../README.md).
+
+![Rev B](docs/images/board_iso_top.png)
+
 Online UPS HAT for the **Orange Pi Zero 3W** (Raspberry-Pi-Zero form factor, 65 × 32 mm,
 same mounting holes and 40-pin header position as Rev A). Rev A is left untouched in the
 repository root; Rev B is a complete redesign generated from one source of truth
@@ -45,6 +50,7 @@ RevB/
   sim/                     ngspice + Python + C simulations, results/ = plots & JSON
   firmware/                ATtiny1617 firmware (ups_logic.c is shared with the simulator)
   pi/                      Orange Pi daemon, CLI, systemd unit, shutdown hook, installer
+  docs/images/             pictures for the READMEs (tools/render_docs.py)
   build/                   generated: schematic.pdf, netlist, ERC/DRC reports, BOM, renders
 ```
 
@@ -55,7 +61,7 @@ python tools/gen_sch.py; python tools/check_design.py
 & "C:/Program Files/KiCad/9.0/bin/kicad-cli.exe" sch erc OPI3W_UPS_RevB.kicad_sch -o build/erc.rpt
 & "C:/Program Files/KiCad/9.0/bin/kicad-cli.exe" sch export netlist OPI3W_UPS_RevB.kicad_sch -o build/netlist.net
 & "C:/Program Files/KiCad/9.0/bin/python.exe" tools/route_pcb.py 250      # places, then routes (needs gcc)
-python tools/check_pcb.py --fab; python sim/pcb_ir.py
+python tools/check_pcb.py --fab; python sim/pcb_ir.py; python tools/render_docs.py
 ```
 
 `route_pcb.py` rewrites the board file: hand edits made in KiCad are lost when it is run again.
@@ -91,6 +97,8 @@ Found during layout and fixed:
 * The XT30 footprint has pad 1 = **−**; the schematic had pad 1 = BAT+ (battery would have been reversed).
 * The header was a top-side part, but the Pi cannot fit above the XT30 → socket moved to the bottom.
 * BQ25895 REGN/BTST/PMID and TPS61088 BOOT capacitors sat up to 7 mm from their pins → moved next to them.
+* Rev A's copper keepout over the Orange Pi's Wi-Fi antenna was missing in Rev B → added on all four layers.
+  It ends at the USB-C connector, 1.75 mm short of the Rev A area.
 * eFuse IN/OUT pads faced the wrong way for the 5 V flow → rotated; pour necks are reserved in the router.
 
 ## Ordering the PCB

@@ -1,7 +1,7 @@
 (export (version "E")
   (design
     (source "C:\\Users\\rifa\\Documents\\KiCad\\OrangePi_Zero3W_UPS_RevA\\ups-orangepizero3w\\RevB\\OPI3W_UPS_RevB.kicad_sch")
-    (date "2026-12-16T09:48:25+0700")
+    (date "2026-12-23T19:22:54+0700")
     (tool "Eeschema 9.0.4")
     (sheet (number "1") (name "/") (tstamps "/")
       (title_block

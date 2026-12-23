@@ -315,8 +315,8 @@ NOTES = {
     "mcu": "ATtiny1617 supervisor on always-on 3.3V (MCP1700). I2C: host on the local bus only while 5V is OFF\n"
            "(Pi unpowered), client at 0x57 while the Pi runs. Q5/Q6 isolate the Pi's I2C when the Pi is off.\n"
            "Local bus: BQ25895 0x6A, MAX17048 0x36, STUSB4500L 0x28, PCF85063A 0x51, MCU 0x57.",
-    "header": "J5 pads use the Pi's own header geometry (top view). Fit a 2x20 female socket on the top side;\n"
-              "the Orange Pi Zero 3W stacks on top with its header pins pointing down.\n"
+    "header": "J5 pads use the Pi's own header geometry (top view). The 2x20 female socket is on the BOTTOM side;\n"
+              "the UPS sits on top of the Orange Pi Zero 3W like a HAT.\n"
               "Pi GPIO: pin 7 = UPS_INT_N (in), pin 11 = SHDN_REQ (in, high = please shut down), pin 13 = PI_ALIVE (out).",
 }
 

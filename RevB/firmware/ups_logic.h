@@ -27,7 +27,7 @@ enum {
     REG_LAST_OFF    = 0x0C, /* R  : reason of last power-off (ups_reason_t) */
     REG_SHDN_REASON = 0x0D, /* R  : reason of pending shutdown request      */
     REG_CMD         = 0x10, /* W  : UPS_CMD_*                               */
-    REG_CFG         = 0x11, /* RW : UPS_CFG_* bits (default 0x07)           */
+    REG_CFG         = 0x11, /* RW : UPS_CFG_* bits (default 0x0F)           */
     REG_LOWBAT      = 0x12, /* RW : low-battery shutdown, mV/20 (165=3.30V) */
     REG_PWRLOSS_S   = 0x13, /* RW : shutdown after N s on battery (0 = off) */
     REG_WDT_S       = 0x14, /* RW : host watchdog timeout s (0 = off)       */

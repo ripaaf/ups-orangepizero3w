@@ -137,7 +137,7 @@
   "I": 5.9,
   "R_mohm": 1.12,
   "drop_mV": 6.6,
-  "P_mW": 38.9,
+  "P_mW": 39.0,
   "jmax_A_mm2": 50.0,
   "limit_mohm": 6,
   "ok": true

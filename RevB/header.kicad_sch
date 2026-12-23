@@ -5252,7 +5252,7 @@
 			)
 		)
 	)
-	(text "J5 pads use the Pi's own header geometry (top view). Fit a 2x20 female socket on the top side;\nthe Orange Pi Zero 3W stacks on top with its header pins pointing down.\nPi GPIO: pin 7 = UPS_INT_N (in), pin 11 = SHDN_REQ (in, high = please shut down), pin 13 = PI_ALIVE (out)."
+	(text "J5 pads use the Pi's own header geometry (top view). The 2x20 female socket is on the BOTTOM side;\nthe UPS sits on top of the Orange Pi Zero 3W like a HAT.\nPi GPIO: pin 7 = UPS_INT_N (in), pin 11 = SHDN_REQ (in, high = please shut down), pin 13 = PI_ALIVE (out)."
 		(exclude_from_sim no)
 		(at 20.32 259.08 0)
 		(effects

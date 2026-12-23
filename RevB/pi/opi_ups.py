@@ -234,7 +234,7 @@ def main():
         elif k in ("lowbat_mv", "restart_mv"):
             ups.write(REG["LOWBAT" if k == "lowbat_mv" else "RESTART_MV"], v // 20)
         elif k in ("powerloss_s", "wdt_s", "off_delay_s"):
-            ups.write(REG[k[:-2].upper() + "_S"], v)
+            ups.write(REG[dict(powerloss_s="PWRLOSS_S", wdt_s="WDT_S", off_delay_s="OFF_DELAY_S")[k]], v)
         else:
             sys.exit("unknown key " + k)
         print("ok")

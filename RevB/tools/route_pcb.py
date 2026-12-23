@@ -1,6 +1,7 @@
 """
 Place + route the Rev B board (run with KiCad's python):
     "C:/Program Files/KiCad/9.0/bin/python.exe" tools/route_pcb.py [--keep-placement] [iterations]
+    ... tools/route_pcb.py --antenna      only re-apply the antenna keepout and refill the pours
 
  1. gen_pcb.py writes the unrouted board
  2. design rules + net classes (JLCPCB 4-layer: 0.15/0.15 mm, vias 0.5/0.3 mm)
@@ -21,6 +22,10 @@ BUILD = os.path.join(PRJ, "build")
 OX, OY, W, H = 100.0, 100.0, 65.0, 32.0
 VIA_D, VIA_H = 0.5, 0.3
 LAYER = {"F": pcbnew.F_Cu, "I": pcbnew.In2_Cu, "B": pcbnew.B_Cu}
+
+# no copper on any layer over the Wi-Fi antenna of the Orange Pi below (area taken from Rev A,
+# which goes on to y = 12.65; here the shield of the USB-C connector starts at y = 11)
+ANTENNA = (59.94, 6.1, 65.0, 10.9)
 
 def mm(v): return pcbnew.FromMM(float(v))
 def V(x, y): return pcbnew.VECTOR2I(mm(OX + x), mm(OY + y))
@@ -105,6 +110,24 @@ def zone(board, net, layer, pts, prio, clearance, thermal):
     z.SetIslandRemovalMode(pcbnew.ISLAND_REMOVAL_MODE_ALWAYS)
     board.Add(z)
 
+def antenna_keepout(board):
+    x0, y0, x1, y1 = ANTENNA
+    for z in [z for z in board.Zones() if z.GetIsRuleArea()]: board.Delete(z)
+    n = 0
+    for v in [v for v in board.GetTracks() if v.GetClass() == "PCB_VIA" and v.GetNetname() == "GND"]:
+        x, y, m = pcbnew.ToMM(v.GetPosition().x) - OX, pcbnew.ToMM(v.GetPosition().y) - OY, VIA_D / 2 + 0.05
+        if x0 - m < x < x1 + m and y0 - m < y < y1 + m: board.Delete(v); n += 1
+    z = pcbnew.ZONE(board)
+    z.SetIsRuleArea(True); z.SetZoneName("ORANGE_PI_ANTENNA_KEEPOUT")
+    z.SetLayerSet(pcbnew.LSET.AllCuMask(4))
+    z.SetDoNotAllowTracks(True); z.SetDoNotAllowVias(True); z.SetDoNotAllowPads(True)
+    z.SetDoNotAllowCopperPour(True); z.SetDoNotAllowFootprints(False)
+    ol = z.Outline(); ol.NewOutline()
+    for x, y in rect(*ANTENNA): ol.Append(mm(OX + x), mm(OY + y))
+    board.Add(z)
+    pcbnew.ZONE_FILLER(board).Fill(board.Zones())
+    print("antenna keepout: %d stitching vias removed" % n)
+
 def dpoly(p, x, y):
     ins = False; best = 1e9; j = len(p) - 1
     for i in range(len(p)):
@@ -136,6 +159,10 @@ def via_arrays(geo):
     return out
 
 def main():
+    if "--antenna" in sys.argv:
+        board = pcbnew.LoadBoard(PCB)
+        antenna_keepout(board)
+        return pcbnew.SaveBoard(PCB, board)
     if "--keep-placement" not in sys.argv:
         subprocess.run([sys.executable, os.path.join(HERE, "gen_pcb.py")], check=True)
     iters = next((a for a in sys.argv[1:] if a.isdigit()), "150")
@@ -188,7 +215,7 @@ def main():
     frame = rect(0.3, 0.3, W - 0.3, H - 0.3)
     zone(board, "GND", pcbnew.In1_Cu, frame, 0, 0.2, True)
     for l in LAYER.values(): zone(board, "GND", l, frame, 0, 0.2, True)
-    pcbnew.ZONE_FILLER(board).Fill(board.Zones())
+    antenna_keepout(board)          # also fills all zones
     pcbnew.SaveBoard(PCB, board)
     print("tracks %d, vias %d (%d stitching)" % (len(tracks), len(allv), len(stitch)))
 

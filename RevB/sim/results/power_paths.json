@@ -1,0 +1,20 @@
+{
+ "usb_attach": {
+  "vgs_on": 4.290378248048651,
+  "vbus_final": 4.672306012883129,
+  "inrush_peak_A": 1.3066138547601962,
+  "vbus_rise_10_90_us": 65.99999999999444,
+  "vbus_before_enable": 1.6972678274763252e-09
+ },
+ "efuse_softstart": {
+  "slew_V_per_ms": 0.2439024390243903,
+  "rise_time_ms": 20.03129656909469,
+  "inrush_peak_A": 1.4301869466145263,
+  "current_limit_hit": false
+ },
+ "usb_unplug_full_load": {
+  "sys_min_V": 3.4375058236779057,
+  "sys_before": 3.7914471597128045,
+  "note": "SYS stays above the TPS61088 UVLO (2.4V) and above 3.3V -> no 5V dropout"
+ }
+}

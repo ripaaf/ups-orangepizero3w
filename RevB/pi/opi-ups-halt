@@ -1,0 +1,8 @@
+#!/bin/sh
+# /usr/lib/systemd/system-shutdown/opi-ups-halt
+# systemd runs this as the very last step, with $1 = halt | poweroff | reboot | kexec.
+# On halt/poweroff tell the UPS that the kernel is done: it cuts 5V after its
+# off-delay (default 8 s).  On reboot do nothing: the UPS keeps 5V on.
+case "$1" in
+    halt|poweroff) /usr/local/bin/opi_ups.py halt-notify 2>/dev/null || true ;;
+esac

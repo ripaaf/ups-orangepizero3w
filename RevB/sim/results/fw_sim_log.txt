@@ -1,0 +1,137 @@
+== S1: battery start, USB plug/unplug, low-battery shutdown, auto restart (1000 mAh) ==
+    t=    0.00s  OFF        vbat=3.79V usb=0 pi_alive=0  (last_off=none)
+    t=    3.32s  BOOTING    vbat=3.79V usb=0 pi_alive=0  (last_off=none)
+    t=   25.35s  RUNNING    vbat=3.68V usb=0 pi_alive=1  (last_off=none)
+  PASS  button starts the Pi, daemon handshake -> RUNNING
+  PASS  3 A Type-C source -> ILIM_3A switch on
+  PASS  input current 2.63 A <= 3 A advertised
+  PASS  charges while running the Pi (soc 100 % after 30 min)
+    t= 4206.38s  SHDN_REQ   vbat=3.29V usb=0 pi_alive=1  (last_off=none)
+    t= 4212.40s  HALT_WAIT  vbat=3.33V usb=0 pi_alive=0  (last_off=none)
+    t= 4225.40s  OFF        vbat=3.40V usb=0 pi_alive=0  (last_off=low-battery)
+  PASS  battery ran down -> graceful low-battery off (low-battery)
+  PASS  Pi halted cleanly before 5V removed (unsafe cuts 0)
+  PASS  battery left at 3.39 V (> 3.0 V cut-off)
+  PASS  stays off on battery (no restart loop)
+    t=16800.01s  BOOTING    vbat=3.53V usb=1 pi_alive=0  (last_off=low-battery)
+    t=16822.04s  RUNNING    vbat=3.43V usb=1 pi_alive=1  (last_off=low-battery)
+  PASS  power returns (1.5 A source) -> auto restart
+  PASS  input current 1.31 A within 1.5 A advertisement
+
+== S2: 2 s button press -> graceful shutdown ==
+    t=    0.00s  OFF        vbat=3.97V usb=0 pi_alive=0  (last_off=none)
+    t=    1.99s  BOOTING    vbat=3.97V usb=0 pi_alive=0  (last_off=none)
+    t=   24.02s  RUNNING    vbat=3.87V usb=0 pi_alive=1  (last_off=none)
+    t=   62.00s  SHDN_REQ   vbat=3.86V usb=0 pi_alive=1  (last_off=none)
+    t=   68.02s  HALT_WAIT  vbat=3.90V usb=0 pi_alive=0  (last_off=none)
+    t=   81.02s  OFF        vbat=3.96V usb=0 pi_alive=0  (last_off=button)
+  PASS  OFF via button, no unsafe cut (button)
+  PASS  button off is not auto-restarted
+
+== S3: 9 s press -> forced off (emergency) ==
+    t=    0.00s  OFF        vbat=3.97V usb=0 pi_alive=0  (last_off=none)
+    t=    1.99s  BOOTING    vbat=3.97V usb=0 pi_alive=0  (last_off=none)
+    t=   24.02s  RUNNING    vbat=3.87V usb=0 pi_alive=1  (last_off=none)
+    t=   62.00s  SHDN_REQ   vbat=3.86V usb=0 pi_alive=1  (last_off=none)
+    t=   68.00s  OFF        vbat=3.96V usb=0 pi_alive=0  (last_off=forced)
+  PASS  forced off after 8 s hold (forced)
+
+== S4: 'sudo reboot' on the Pi keeps 5V on ==
+    t=    0.00s  OFF        vbat=3.97V usb=0 pi_alive=0  (last_off=none)
+    t=    1.99s  BOOTING    vbat=3.97V usb=0 pi_alive=0  (last_off=none)
+    t=   24.02s  RUNNING    vbat=3.87V usb=0 pi_alive=1  (last_off=none)
+  PASS  rebooted without losing power (boots=1 unsafe=0)
+
+== S5: 'sudo poweroff' on the Pi ==
+    t=    0.00s  OFF        vbat=3.97V usb=0 pi_alive=0  (last_off=none)
+    t=    1.99s  BOOTING    vbat=3.97V usb=0 pi_alive=0  (last_off=none)
+    t=   24.02s  RUNNING    vbat=3.87V usb=0 pi_alive=1  (last_off=none)
+    t=  111.02s  HALT_WAIT  vbat=3.95V usb=0 pi_alive=0  (last_off=none)
+    t=  119.02s  OFF        vbat=3.96V usb=0 pi_alive=0  (last_off=host-halt)
+  PASS  5V cut after halt notify + 8 s (host-halt)
+
+== S6: Pi hangs -> watchdog power cycle ==
+    t=    0.00s  OFF        vbat=3.97V usb=0 pi_alive=0  (last_off=none)
+    t=    1.99s  BOOTING    vbat=3.97V usb=0 pi_alive=0  (last_off=none)
+    t=   24.02s  RUNNING    vbat=3.87V usb=0 pi_alive=1  (last_off=none)
+    t=  149.08s  CYCLE_WAIT vbat=3.96V usb=0 pi_alive=0  (last_off=watchdog)
+    t=  154.08s  BOOTING    vbat=3.96V usb=0 pi_alive=0  (last_off=watchdog)
+    t=  176.11s  RUNNING    vbat=3.85V usb=0 pi_alive=1  (last_off=watchdog)
+  PASS  watchdog (30 s) power-cycled the hung Pi, running again (boots=2)
+
+== S7: Pi without the daemon ==
+    t=    0.00s  OFF        vbat=3.97V usb=0 pi_alive=0  (last_off=none)
+    t=    1.99s  BOOTING    vbat=3.97V usb=0 pi_alive=0  (last_off=none)
+    t=  121.99s  RUNNING    vbat=3.86V usb=0 pi_alive=0  (last_off=none)
+  PASS  no PI_ALIVE: still powered (plain UPS mode)
+    t=  202.00s  SHDN_REQ   vbat=3.85V usb=0 pi_alive=0  (last_off=none)
+    t=  212.00s  HALT_WAIT  vbat=3.85V usb=0 pi_alive=0  (last_off=none)
+    t=  212.01s  OFF        vbat=3.95V usb=0 pi_alive=0  (last_off=button)
+  PASS  long press: 10 s LED warning then off
+
+== S8: RTC alarm wakes the Pi ==
+    t=    0.00s  OFF        vbat=3.97V usb=0 pi_alive=0  (last_off=none)
+    t=   30.00s  BOOTING    vbat=3.97V usb=0 pi_alive=0  (last_off=none)
+    t=   52.03s  RUNNING    vbat=3.87V usb=0 pi_alive=1  (last_off=none)
+  PASS  RTC alarm -> Pi booted
+    t=  100.00s  SHDN_REQ   vbat=3.86V usb=0 pi_alive=1  (last_off=none)
+    t=  106.02s  HALT_WAIT  vbat=3.90V usb=0 pi_alive=0  (last_off=none)
+    t=  119.02s  OFF        vbat=3.96V usb=0 pi_alive=0  (last_off=host-command)
+  PASS  after shutdown the alarm flag is cleared, no re-wake
+  PASS  stays off (boots=1)
+
+== S9: short circuit on 5V_OUT ==
+    t=    0.00s  OFF        vbat=3.97V usb=0 pi_alive=0  (last_off=none)
+    t=    1.99s  BOOTING    vbat=3.97V usb=0 pi_alive=0  (last_off=none)
+    t=   24.02s  RUNNING    vbat=3.87V usb=0 pi_alive=1  (last_off=none)
+    t=   63.00s  FAULT      vbat=3.96V usb=0 pi_alive=0  (last_off=efuse)
+  PASS  eFuse fault latched after 3 s, boost off
+    t=   70.21s  OFF        vbat=3.96V usb=0 pi_alive=0  (last_off=efuse)
+  PASS  button clears the fault
+
+== S10: USB plugged into an empty pack on a default-USB port ==
+    t=    0.00s  OFF        vbat=3.09V usb=0 pi_alive=0  (last_off=none)
+  PASS  0.57 A port + 3.18 V battery: start postponed
+    t= 1103.34s  BOOTING    vbat=3.60V usb=1 pi_alive=0  (last_off=none)
+    t= 1125.37s  RUNNING    vbat=3.49V usb=1 pi_alive=1  (last_off=none)
+  PASS  starts once the battery reached the 3.6 V restart level
+    t= 1962.11s  SHDN_REQ   vbat=3.30V usb=1 pi_alive=1  (last_off=none)
+    t= 1968.13s  HALT_WAIT  vbat=3.34V usb=1 pi_alive=0  (last_off=none)
+    t= 1981.13s  OFF        vbat=3.42V usb=1 pi_alive=0  (last_off=low-battery)
+    t= 9565.99s  BOOTING    vbat=4.10V usb=1 pi_alive=0  (last_off=low-battery)
+    t= 9588.02s  RUNNING    vbat=4.00V usb=1 pi_alive=1  (last_off=low-battery)
+  PASS  no brown-out on the weak port (vbat 3.92 V, state RUNNING)
+  PASS  no rapid on/off cycling on the weak port (boots=2 in 3 h)
+  PASS  input current 0.63 A within default-USB limit
+
+== S11: power-loss shutdown timer (60 s) + restart ==
+    t=    0.00s  OFF        vbat=4.22V usb=1 pi_alive=0  (last_off=none)
+    t=    1.99s  BOOTING    vbat=4.22V usb=1 pi_alive=0  (last_off=none)
+    t=   24.02s  RUNNING    vbat=4.20V usb=1 pi_alive=1  (last_off=none)
+    t=  159.99s  SHDN_REQ   vbat=3.97V usb=0 pi_alive=1  (last_off=none)
+    t=  166.01s  HALT_WAIT  vbat=4.01V usb=0 pi_alive=0  (last_off=none)
+    t=  179.01s  OFF        vbat=4.07V usb=0 pi_alive=0  (last_off=power-loss)
+  PASS  graceful off 60 s after the outage (power-loss)
+    t=  200.01s  BOOTING    vbat=4.23V usb=1 pi_alive=0  (last_off=power-loss)
+    t=  222.04s  RUNNING    vbat=4.21V usb=1 pi_alive=1  (last_off=power-loss)
+  PASS  power back -> restarted
+
+== S12: USB returns while a power-loss shutdown is in progress ==
+    t=    0.00s  OFF        vbat=4.22V usb=1 pi_alive=0  (last_off=none)
+    t=    1.99s  BOOTING    vbat=4.22V usb=1 pi_alive=0  (last_off=none)
+    t=   24.02s  RUNNING    vbat=4.20V usb=1 pi_alive=1  (last_off=none)
+    t=  129.99s  SHDN_REQ   vbat=3.97V usb=0 pi_alive=1  (last_off=none)
+    t=  136.01s  HALT_WAIT  vbat=4.24V usb=1 pi_alive=0  (last_off=none)
+    t=  149.01s  OFF        vbat=4.24V usb=1 pi_alive=0  (last_off=power-loss)
+    t=  151.01s  BOOTING    vbat=4.24V usb=1 pi_alive=0  (last_off=power-loss)
+    t=  173.04s  RUNNING    vbat=4.22V usb=1 pi_alive=1  (last_off=power-loss)
+  PASS  shutdown completed cleanly, then auto restart (boots=2)
+
+== S13: daemon stopped by hand (systemctl stop) ==
+    t=    0.00s  OFF        vbat=4.06V usb=0 pi_alive=0  (last_off=none)
+    t=    1.99s  BOOTING    vbat=4.06V usb=0 pi_alive=0  (last_off=none)
+    t=   24.02s  RUNNING    vbat=3.96V usb=0 pi_alive=1  (last_off=none)
+  PASS  Pi keeps power without the daemon (RUNNING)
+  PASS  daemon restart re-arms handshake and watchdog
+
+33 checks, 0 failed

@@ -1,0 +1,145 @@
+[
+ {
+  "path": "USB-C -> Q1",
+  "net": "VBUS_RAW",
+  "I": 2.91,
+  "R_mohm": 1.75,
+  "drop_mV": 5.1,
+  "P_mW": 14.8,
+  "jmax_A_mm2": 119.0,
+  "limit_mohm": 15,
+  "ok": true
+ },
+ {
+  "path": "Q1 -> charger VBUS",
+  "net": "VBUS",
+  "I": 2.91,
+  "R_mohm": 2.39,
+  "drop_mV": 7.0,
+  "P_mW": 20.3,
+  "jmax_A_mm2": 170.0,
+  "limit_mohm": 15,
+  "ok": true
+ },
+ {
+  "path": "charger SW -> L1",
+  "net": "SW_CHG",
+  "I": 3.5,
+  "R_mohm": 1.71,
+  "drop_mV": 6.0,
+  "P_mW": 20.9,
+  "jmax_A_mm2": 132.0,
+  "limit_mohm": 10,
+  "ok": true
+ },
+ {
+  "path": "L1 -> SYS pins",
+  "net": "SYS",
+  "I": 3.5,
+  "R_mohm": 3.52,
+  "drop_mV": 12.3,
+  "P_mW": 43.2,
+  "jmax_A_mm2": 99.0,
+  "limit_mohm": 10,
+  "ok": true
+ },
+ {
+  "path": "XT30 -> fuse",
+  "net": "BAT_CONN",
+  "I": 5.9,
+  "R_mohm": 1.25,
+  "drop_mV": 7.4,
+  "P_mW": 43.4,
+  "jmax_A_mm2": 120.0,
+  "limit_mohm": 5,
+  "ok": true
+ },
+ {
+  "path": "fuse -> charger BAT",
+  "net": "BAT",
+  "I": 5.9,
+  "R_mohm": 5.26,
+  "drop_mV": 31.0,
+  "P_mW": 183.1,
+  "jmax_A_mm2": 198.0,
+  "limit_mohm": 8,
+  "ok": true
+ },
+ {
+  "path": "SYS pins -> L2",
+  "net": "SYS",
+  "I": 5.9,
+  "R_mohm": 3.79,
+  "drop_mV": 22.4,
+  "P_mW": 132.0,
+  "jmax_A_mm2": 166.0,
+  "limit_mohm": 8,
+  "ok": true
+ },
+ {
+  "path": "L2 -> boost SW",
+  "net": "BOOST_SW",
+  "I": 5.9,
+  "R_mohm": 0.6,
+  "drop_mV": 3.6,
+  "P_mW": 21.0,
+  "jmax_A_mm2": 122.0,
+  "limit_mohm": 5,
+  "ok": true
+ },
+ {
+  "path": "boost OUT -> eFuse",
+  "net": "BOOST_OUT",
+  "I": 3.0,
+  "R_mohm": 3.11,
+  "drop_mV": 9.3,
+  "P_mW": 28.0,
+  "jmax_A_mm2": 135.0,
+  "limit_mohm": 10,
+  "ok": true
+ },
+ {
+  "path": "eFuse -> Pi 5V pins",
+  "net": "5V_OUT",
+  "I": 3.0,
+  "R_mohm": 2.65,
+  "drop_mV": 8.0,
+  "P_mW": 23.9,
+  "jmax_A_mm2": 186.0,
+  "limit_mohm": 10,
+  "ok": true
+ },
+ {
+  "path": "eFuse -> AUX 5V",
+  "net": "5V_OUT",
+  "I": 2.0,
+  "R_mohm": 8.26,
+  "drop_mV": 16.5,
+  "P_mW": 33.0,
+  "jmax_A_mm2": 120.0,
+  "limit_mohm": 15,
+  "ok": true
+ },
+ {
+  "path": "Pi GND -> boost GND",
+  "net": "GND",
+  "I": 3.0,
+  "R_mohm": 0.47,
+  "drop_mV": 1.4,
+  "P_mW": 4.2,
+  "jmax_A_mm2": 19.0,
+  "limit_mohm": 6,
+  "ok": true
+ },
+ {
+  "path": "boost GND -> XT30-",
+  "net": "GND",
+  "I": 5.9,
+  "R_mohm": 1.12,
+  "drop_mV": 6.6,
+  "P_mW": 38.9,
+  "jmax_A_mm2": 50.0,
+  "limit_mohm": 6,
+  "ok": true
+ }
+]

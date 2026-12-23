@@ -1,0 +1,400 @@
+(footprint "ESDA25P35-1U1M"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -1.85 -0.2 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "cfbe704d-7b57-47ef-9d6e-c1c512b9702b")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "ESDA25P35-1U1M"
+		(at 5.625 0 270)
+		(layer "F.Fab")
+		(uuid "1c06d912-2537-4c5b-b437-88e7da75ada4")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1c742f5b-1f5a-4ad5-9194-4cfde04f37b9")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6b7c0848-1966-4cf0-99e2-ed3945fdb788")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MF" "STMicroelectronics"
+		(at 0 0 270)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0d6ec7bf-32a6-4a62-8e2c-49d91663e828")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MAXIMUM_PACKAGE_HEIGHT" "0.6 mm"
+		(at 0 0 270)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5ff2e63f-2077-4a2f-9307-9b404d8a7bca")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Package" "QFN-2L, 1.6 × 1.0 mm"
+		(at 0 0 270)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cb39a686-91e9-4c3a-b395-bb1aa07923ea")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Price" "None"
+		(at 0 0 270)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b9bba60b-501f-4797-a1f9-2daa897195af")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Check_prices" "https://www.snapeda.com/parts/ESDA25P35-1U1M/STMicroelectronics/view-part/?ref=eda"
+		(at 0 0 270)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bf414852-1738-4d93-b1c8-7f97aad63462")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "STANDARD" "Manufacturer Recommendations"
+		(at 0 0 270)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "64a1885c-b84e-4b88-8168-5e967601122b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "PARTREV" "2"
+		(at 0 0 270)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e0ecbcc1-eddd-4bd2-83f1-3eaa8e4b7631")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SnapEDA_Link" "https://www.snapeda.com/parts/ESDA25P35-1U1M/STMicroelectronics/view-part/?ref=snap"
+		(at 0 0 270)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c08548d9-f006-444d-b011-18bf2c0a8596")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "ESDA25P35-1U1M"
+		(at 0 0 270)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "465be6c4-4388-4a7b-9283-61f0a92d0b6c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Purchase-URL" "https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=829806&manufacturer=STMicroelectronics&part_name=ESDA25P35-1U1M&search_term=esda25p35-1u1m"
+		(at 0 0 270)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "00b92f95-27f8-4a36-afb8-77c44762aca6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description_1" "41V Clamp 35A (8/20µs) Ipp Tvs Diode Surface Mount 1610"
+		(at 0 0 270)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9d490b3b-2eb6-43d4-b2a5-a7abcfaad661")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Availability" "In Stock"
+		(at 0 0 270)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c2c18263-21db-4497-8271-1eec02726d77")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER" "STMicroelectronics"
+		(at 0 0 270)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9198ccb3-67d2-4ed0-b7d0-c25603c12a46")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Function" "USB-C CC ESD / short-to-VBUS protection"
+		(at 0 0 270)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f3a8bc13-2f98-4ba3-af3d-8be67e8455d4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.8 -0.72)
+		(end 0.8 -0.72)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4c8fd74c-9b3e-4831-bd80-db9be42b986e")
+	)
+	(fp_line
+		(start -0.8 0.72)
+		(end 0.8 0.72)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7df39622-1dbb-4cbc-a911-b3a068152885")
+	)
+	(fp_circle
+		(center -1.5 0)
+		(end -1.4 0)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "e911315e-73ae-4e90-8df5-69c5177d5464")
+	)
+	(fp_poly
+		(pts
+			(xy -0.885 -0.38) (xy -0.365 -0.38) (xy -0.365 0.38) (xy -0.885 0.38)
+		)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Paste")
+		(uuid "dea5f5fd-9c62-4a5f-af15-6a8dc0db0c08")
+	)
+	(fp_poly
+		(pts
+			(xy 0.365 -0.38) (xy 0.885 -0.38) (xy 0.885 0.38) (xy 0.365 0.38)
+		)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Paste")
+		(uuid "30375c19-41cb-4bb1-a046-a6168c9cc4eb")
+	)
+	(fp_line
+		(start -1.15 -0.7835)
+		(end -1.15 0.7835)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ff4a9ec8-73da-4904-8baa-aae70f40da29")
+	)
+	(fp_line
+		(start -1.15 0.7835)
+		(end 1.15 0.7835)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f59baa03-1c73-4a0d-82cb-304e5db2f27b")
+	)
+	(fp_line
+		(start 1.15 -0.7835)
+		(end -1.15 -0.7835)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "75241481-3c1b-4958-a555-0819edb3dee2")
+	)
+	(fp_line
+		(start 1.15 0.7835)
+		(end 1.15 -0.7835)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "836d115c-d1a2-4949-b930-63dd992a6255")
+	)
+	(fp_line
+		(start -0.8 -0.5)
+		(end 0.8 -0.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5a8eb124-12cb-47db-9d4f-707caef260f9")
+	)
+	(fp_line
+		(start -0.8 0.5)
+		(end -0.8 -0.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "92f55815-c10c-46cf-bd4f-02039294445b")
+	)
+	(fp_line
+		(start 0.8 -0.5)
+		(end 0.8 0.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a31a58eb-81a5-4388-beb8-8c418d908969")
+	)
+	(fp_line
+		(start 0.8 0.5)
+		(end -0.8 0.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "86801f0c-ffea-42a3-b326-cd5100688dd4")
+	)
+	(fp_circle
+		(center -1.5 0)
+		(end -1.4 0)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "08fe638b-a0a1-43a9-b3b4-607d957f55b0")
+	)
+	(pad "A" smd rect
+		(at 0.625 0 270)
+		(size 0.55 0.8)
+		(layers "F.Cu" "F.Mask")
+		(uuid "79c59b17-5a30-4bfa-b12b-d7b8fd810ebb")
+	)
+	(pad "C" smd rect
+		(at -0.625 0 270)
+		(size 0.55 0.8)
+		(layers "F.Cu" "F.Mask")
+		(uuid "42f35289-0b5b-4e4f-a4ef-644cca26fb05")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/3d/ESDA25P35-1U1M.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz -90 0 0))
+	)
+)

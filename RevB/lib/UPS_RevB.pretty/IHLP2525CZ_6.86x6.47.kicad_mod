@@ -1,0 +1,460 @@
+(footprint "IHLP2525CZ_6.86x6.47"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -4.15 0)
+		(layer "F.SilkS")
+		(uuid "0d9367d1-d7fb-4b27-9fe9-425a82f5439f")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "IHLP2525CZ_6.86x6.47"
+		(at 4.878 4.258 0)
+		(layer "F.Fab")
+		(uuid "42a8c8c6-7c61-4ccc-9c06-01f9c263d3b3")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "95fe0c0b-f1d8-4e50-8743-04bbae4222bb")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a9c8abfb-97a6-4d90-a4ef-7ba53a35b268")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MF" "Vishay Dale"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "822b4d41-e2a6-45ab-ab1d-0379d197180c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MAXIMUM_PACKAGE_HEIGHT" "3.0mm"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bc81c2a8-78f8-4755-950a-eb435693cb16")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Package" "Non Standard Vishay"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ce73a200-03c2-4991-be55-e006c3affb12")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Price" "None"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "68fd916e-9135-4a69-9b12-47af83448d23")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Check_prices" "https://www.snapeda.com/parts/IHLP2525CZER2R2M01/Vishay+Dale/view-part/?ref=eda"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f6c36a74-b67d-41ca-bb0f-fa4bd3ae7a55")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "STANDARD" "IPC 7351B"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3d942bfb-240b-4688-887e-67d01bf7d0d3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "PARTREV" "16-Oct-2020"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "15c69c6e-2b90-48ff-9c71-a6c5b638ce05")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SnapEDA_Link" "https://www.snapeda.com/parts/IHLP2525CZER2R2M01/Vishay+Dale/view-part/?ref=snap"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "41640488-a526-4577-8dfd-36a0a5be7ece")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MP" "IHLP2525CZER2R2M01"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2e5592cf-11fc-4aad-b494-4ac2169744e0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Purchase-URL" "https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=45217&manufacturer=Vishay Dale&part_name=IHLP2525CZER2R2M01&search_term=ihlp2525czer2r2m01"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7c3459eb-d529-475d-909b-228ad8b4353a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description_1" "2.2uH Shielded Molded Inductor 8A 20 mOhms Non Standard surface mount 2525 (6363 metric)"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cc0be16d-531b-4d47-96bb-0eb0d420b804")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Availability" "In Stock"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7938aaee-bf70-4aa2-aa6f-d76aa3f02003")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER" "VISHAY"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ac55606a-5f8f-4073-befb-9601a0ea35e3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -3.235 -2.25)
+		(end -3.235 -3.235)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8163a1e2-7a73-4a08-ac42-261e46c61258")
+	)
+	(fp_line
+		(start -3.235 2.25)
+		(end -3.235 3.235)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4e85ec79-07ad-495f-8fb5-aaf0806bcfe3")
+	)
+	(fp_line
+		(start -3.235 3.235)
+		(end 3.235 3.235)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a3545cea-d6f8-4b35-9925-58545222059f")
+	)
+	(fp_line
+		(start 3.235 -3.235)
+		(end -3.235 -3.235)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "72dfa2b4-ed88-43f2-9ecb-e163be688ee5")
+	)
+	(fp_line
+		(start 3.235 -2.25)
+		(end 3.235 -3.235)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e9e54ad6-42ea-404b-883f-812f69d392a6")
+	)
+	(fp_line
+		(start 3.235 2.25)
+		(end 3.235 3.235)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f6414b99-9591-40d4-b08f-eafc42482456")
+	)
+	(fp_line
+		(start -4.375 -1.995)
+		(end -3.485 -1.995)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6043acec-add9-4c3c-b5d4-e4694b02cd07")
+	)
+	(fp_line
+		(start -4.375 1.995)
+		(end -4.375 -1.995)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b367db45-cab8-4258-b99c-5cd90ce4eea6")
+	)
+	(fp_line
+		(start -3.485 -3.485)
+		(end 3.485 -3.485)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c3b6e3f7-783f-4653-b452-a189c8fdb21d")
+	)
+	(fp_line
+		(start -3.485 -1.995)
+		(end -3.485 -3.485)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "11177e03-7367-4238-aec0-4530c4c7a562")
+	)
+	(fp_line
+		(start -3.485 1.995)
+		(end -4.375 1.995)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a4f3e115-f4cd-4865-9348-b1699b727782")
+	)
+	(fp_line
+		(start -3.485 3.485)
+		(end -3.485 1.995)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f1cd9329-3ef9-4446-a9f4-8e14dfff647e")
+	)
+	(fp_line
+		(start 3.485 -3.485)
+		(end 3.485 -1.995)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d086ee3f-3aaf-4222-aae7-e662577217df")
+	)
+	(fp_line
+		(start 3.485 -1.995)
+		(end 4.375 -1.995)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1cf18467-dd68-46f0-9a4c-8184680b0966")
+	)
+	(fp_line
+		(start 3.485 1.995)
+		(end 3.485 3.485)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "022f5920-f84f-45ea-a1ac-946d7a6bb56a")
+	)
+	(fp_line
+		(start 3.485 3.485)
+		(end -3.485 3.485)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4a4baa59-4357-4f8d-9f0e-2e67a3949997")
+	)
+	(fp_line
+		(start 4.375 -1.995)
+		(end 4.375 1.995)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "58f79da0-4137-42ae-b507-dc0c32e9db52")
+	)
+	(fp_line
+		(start 4.375 1.995)
+		(end 3.485 1.995)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1af8c66a-7270-44f3-84ef-76e14d2af916")
+	)
+	(fp_line
+		(start -3.235 -3.235)
+		(end -3.235 3.235)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "533b5d15-8dd6-48cc-9d85-29db2b982ce2")
+	)
+	(fp_line
+		(start -3.235 3.235)
+		(end 3.235 3.235)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "13215c72-d137-474c-9725-e71cd73b1952")
+	)
+	(fp_line
+		(start 3.235 -3.235)
+		(end -3.235 -3.235)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1f9531db-94ff-4d51-b432-0f2a644dc415")
+	)
+	(fp_line
+		(start 3.235 3.235)
+		(end 3.235 -3.235)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "834bf2b3-54c9-4455-9862-6bd5627dc1b8")
+	)
+	(pad "1" smd rect
+		(at -2.95 0)
+		(size 2.35 3.49)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3b6e23bc-d57e-41d9-b79a-c821635c9331")
+	)
+	(pad "2" smd rect
+		(at 2.95 0)
+		(size 2.35 3.49)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b72e48c6-9d19-413c-97ca-5f821e9c39bd")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/3d/IHLP2525CZER2R2M01.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz -90 0 0))
+	)
+)

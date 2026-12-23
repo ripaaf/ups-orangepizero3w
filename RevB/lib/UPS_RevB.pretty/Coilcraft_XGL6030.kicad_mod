@@ -1,0 +1,285 @@
+(footprint "Coilcraft_XGL6030"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Coilcraft XGL6030 shielded power inductor, recommended land pattern; suitable for XGL6030-122MEC 1.2uH")
+	(tags "Coilcraft XGL6030 shielded power inductor 1.2uH high current")
+	(property "Reference" "REF**"
+		(at 0 -4.08 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "115f5c92-9516-4a3c-92ef-a6182084244a")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Coilcraft_XGL6030"
+		(at 0 4.3 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "069c7df6-4a2b-4738-a5e4-245c97e519c2")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Datasheet" "~"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "db0ca1d5-7394-42fb-8eaa-d08013e18fcf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Inductor"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "20383146-0e71-4cb9-82e7-812ed8fa423a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Function" "TPS61088 boost power inductor"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b2d55a14-5739-412e-9e2e-51355994ea7e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Target Isat" ">= 12A"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "190e8870-b910-4e8d-b5bf-f673b4898f7e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Target Irms" ">= 10A"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ee8a565d-5dfb-414b-bff4-e90529818ae5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Target DCR" "<= 10mΩ preferred"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f4ffc58a-5052-41df-87f6-edd8ecc84643")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Shielded" "Yes"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d763155e-f7ef-4d2a-bb1c-5e834a0e170f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Tolerance" "±20%"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c5122588-6fd8-4067-8ffb-66a65eb6d34a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "XGL6030-122MEC"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cd734dc4-0b6d-4d96-b766-04ada4d2c6a1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Coilcraft"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "815e8c75-4fd3-4709-abca-532b97ba694b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -3 -3.48)
+		(end 3 -3.48)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a7c2a4fb-e322-42de-bd37-c182fa24c955")
+	)
+	(fp_line
+		(start -3 3.48)
+		(end 3 3.48)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f1ab94e3-5390-4298-bbd5-1b6e1c63e8c4")
+	)
+	(fp_circle
+		(center -3.65 -2.9)
+		(end -3.45 -2.9)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "8bdaa48d-ab52-4ede-b115-5871fa90fe9a")
+	)
+	(fp_rect
+		(start -3.575 -3.605)
+		(end 3.575 3.605)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "a4ff0870-5e73-419e-a275-6d6a2e7e6262")
+	)
+	(fp_line
+		(start -3.255 -3.355)
+		(end 3.255 -3.355)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0431c1e3-ec88-430d-97a9-f9ecc7d72d92")
+	)
+	(fp_line
+		(start -3.255 -2.855)
+		(end -2.755 -3.355)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4fe32f24-450d-463a-8a39-ffc38e7ee484")
+	)
+	(fp_line
+		(start -3.255 3.355)
+		(end -3.255 -2.855)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e4967473-1f30-4673-bd71-96e63550eb81")
+	)
+	(fp_line
+		(start 3.255 -3.355)
+		(end 3.255 3.355)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1043ec29-d522-4672-a503-914f89ef389d")
+	)
+	(fp_line
+		(start 3.255 3.355)
+		(end -3.255 3.355)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6bbdf46d-1873-4b4b-a376-037f19080d87")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "4851ef69-4ecb-4845-baf5-8e372be978b1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.02 0)
+		(size 2.61 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7a4b833e-264c-4dd5-9665-7993c221cdf4")
+	)
+	(pad "2" smd rect
+		(at 2.02 0)
+		(size 2.61 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2d0f8a8f-d4a2-4fa2-b71c-866dfd514bce")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/3d/XGL6030.STEP"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz -90 0 0))
+	)
+)

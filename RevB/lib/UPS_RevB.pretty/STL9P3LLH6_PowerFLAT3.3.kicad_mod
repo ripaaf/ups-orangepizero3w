@@ -1,0 +1,477 @@
+(footprint "STL9P3LLH6_PowerFLAT3.3"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -2.45 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "dd0624bb-1a12-446c-8da0-3c88d16fb689")
+		(effects
+			(font
+				(size 0.68 0.68)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "STL9P3LLH6_PowerFLAT3.3"
+		(at 11.684 2.921 0)
+		(layer "F.Fab")
+		(uuid "50cb05dd-3f7a-47e6-a3fe-492d8c853183")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e58a207c-e60c-463e-a0c7-bb7a1cc8ce99")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6657dfc1-2fc1-4bce-a038-d9fb2c838199")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MF" "STMicroelectronics"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6beac9ba-6eda-43e1-9af6-88dcbd1244ef")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MAXIMUM_PACKAGE_HEIGHT" "0.9mm"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9c958cfa-0c1d-4900-8ead-b7a426112b7c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Package" "PowerFLAT 3.3x3.3"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "98d32dca-dfc4-4d86-a558-1553f37e91bd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Price" "None"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d98dbf46-5ff5-4bb9-bc10-0c7cb6a1cbe3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Check_prices" "https://www.snapeda.com/parts/STL9P3LLH6/STMicroelectronics/view-part/?ref=eda"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3cdb1f6a-f54e-4e2c-9854-4ec09fef2e4c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "STANDARD" "Manufacturer recommendations"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cc16ad71-ab40-4308-9b51-13ae2cec1dae")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "PARTREV" "3"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2588c8eb-3a78-4143-8ac2-4a7bb82245f1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SnapEDA_Link" "https://www.snapeda.com/parts/STL9P3LLH6/STMicroelectronics/view-part/?ref=snap"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "658a5a26-306d-40b6-bb5c-0d5e0d210089")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "STL9P3LLH6"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "accfe9ac-9b88-4c33-bcc1-8beefa657c65")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Purchase-URL" "https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=823634&manufacturer=STMicroelectronics&part_name=STL9P3LLH6&search_term=None"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5d771d28-9e94-45c7-bb40-d947c306c7de")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description_1" "P-Channel 30 V 9A (Tc) 3W (Ta) Surface Mount PowerFlat™ (3.3x3.3)"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fc050e15-8b58-4720-abd4-9df272f1355f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Availability" "In Stock"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f863c05c-dc1c-4a40-ae27-7db316e4179e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER" "ST Microelectronics"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7b2896a6-0c9d-4dab-8877-b190bd0ebb3e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -0.3 -1.855) (xy 0.3 -1.855) (xy 0.3 1.855) (xy -0.3 1.855)
+		)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "ec7a4811-8366-4531-8abd-5acb8eb41a56")
+	)
+	(fp_line
+		(start -1.55 -1.625)
+		(end -1.55 -1.495)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "813d3303-c2f7-41cb-9590-c7c4dbae88ac")
+	)
+	(fp_line
+		(start -1.55 -1.625)
+		(end -0.62 -1.625)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "347cc4e9-4349-43c1-9b3d-ba5e5a9ff84b")
+	)
+	(fp_line
+		(start -1.55 1.495)
+		(end -1.55 1.625)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "50ecf5a9-d1d2-4278-80e3-bf20c99af600")
+	)
+	(fp_line
+		(start -0.62 1.625)
+		(end -1.55 1.625)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "dca81331-8567-449d-9b8d-95614c5093e0")
+	)
+	(fp_line
+		(start 0.62 -1.625)
+		(end 1.55 -1.625)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "83535ed4-5dc5-451a-95cf-06b50fa545ca")
+	)
+	(fp_line
+		(start 1.55 -1.495)
+		(end 1.55 -1.625)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9622c80b-9499-4c7e-867b-9c2dcbb71940")
+	)
+	(fp_line
+		(start 1.55 1.625)
+		(end 0.62 1.625)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0172a18b-f1c9-466d-911c-219a3af43e31")
+	)
+	(fp_line
+		(start 1.55 1.625)
+		(end 1.55 1.495)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "36e9ae82-b6df-4eed-9c5c-0e387fba5164")
+	)
+	(fp_circle
+		(center -2.45 -0.975)
+		(end -2.35 -0.975)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "f1f59490-795d-4d5f-bb16-0165fc8e5243")
+	)
+	(fp_poly
+		(pts
+			(xy -0.06 -0.775) (xy 1.46 -0.775) (xy 1.46 0.775) (xy -0.06 0.775)
+		)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Paste")
+		(uuid "20fba536-baa6-4fb0-b5a2-1cd267eda51f")
+	)
+	(fp_line
+		(start -2.15 -2.005)
+		(end -2.15 2.005)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c7d08632-fda6-4d80-9352-98aeaa9526df")
+	)
+	(fp_line
+		(start -2.15 -2.005)
+		(end 2.15 -2.005)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6f43e78e-094b-4102-8bd7-97ffe2933fb6")
+	)
+	(fp_line
+		(start 2.15 2.005)
+		(end -2.15 2.005)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "552c6524-130d-4740-af2c-d777a2924dc1")
+	)
+	(fp_line
+		(start 2.15 2.005)
+		(end 2.15 -2.005)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5f33e916-8c47-4d20-a886-5585d167f5b8")
+	)
+	(fp_line
+		(start -1.55 -1.625)
+		(end -1.55 1.625)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7ca521b0-6979-460e-9cee-82ede10ffc95")
+	)
+	(fp_line
+		(start -1.55 -1.625)
+		(end 1.55 -1.625)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3b069426-cd47-4ec5-8ae2-5513c28b71d4")
+	)
+	(fp_line
+		(start 1.55 1.625)
+		(end -1.55 1.625)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6396ed52-6a85-472d-8df9-8ff08250bf9f")
+	)
+	(fp_line
+		(start 1.55 1.625)
+		(end 1.55 -1.625)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "974cac4f-6a29-442b-b203-2eb59003caec")
+	)
+	(fp_circle
+		(center -2.45 -0.975)
+		(end -2.35 -0.975)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "899e3506-6b02-4db7-9570-36d5f93a52e0")
+	)
+	(pad "1" smd rect
+		(at -1.525 -0.975)
+		(size 0.75 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c0a45b37-16f8-41bd-b440-9d77cc4afe8f")
+	)
+	(pad "2" smd rect
+		(at -1.525 -0.325)
+		(size 0.75 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "107e1897-9b8c-49b8-9375-5f8c8daeb566")
+	)
+	(pad "3" smd rect
+		(at -1.525 0.325)
+		(size 0.75 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "19da50aa-8f35-41c6-a03a-1e3ad488d519")
+	)
+	(pad "4" smd rect
+		(at -1.525 0.975)
+		(size 0.75 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "63049113-7ab4-482e-99a5-f5d002564334")
+	)
+	(pad "5" smd rect
+		(at 0.7 0)
+		(size 2.4 2.45)
+		(layers "F.Cu" "F.Mask")
+		(uuid "8bb769c0-b014-4c12-858a-c8a8bcd34216")
+	)
+	(pad "5_1" smd rect
+		(at 0 -1.49)
+		(size 0.4 0.53)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5f30cf8f-12d8-4aec-a73e-b5b10620d575")
+	)
+	(pad "5_2" smd rect
+		(at 0 1.49)
+		(size 0.4 0.53)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f06d7800-cef5-452f-86d7-5852a0ed41d4")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/3d/STL9P3LLH6.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz -90 0 0))
+	)
+)

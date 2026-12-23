@@ -1,0 +1,14 @@
+[Unit]
+Description=OPI3W UPS Rev B handshake daemon (shutdown request, watchdog, status)
+After=multi-user.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/opi_ups.py daemon
+Restart=always
+RestartSec=2
+# PI_ALIVE is released when this stops; the UPS waits for the halt-notify hook (or 120 s)
+TimeoutStopSec=5
+
+[Install]
+WantedBy=multi-user.target

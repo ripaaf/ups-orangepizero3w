@@ -1,0 +1,286 @@
+(footprint "TPS259470ARPW_VQFN10"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Texas Instruments RPW0010A VQFN-HR-10, 2.0x2.0mm, 0.45mm pitch; corner terminals use duplicate same-number pad primitives to form the recommended L-shaped lands")
+	(tags "TPS25947 RPW0010A VQFN-HR-10 eFuse")
+	(property "Reference" "REF**"
+		(at -0.1 -2.25 0)
+		(layer "F.SilkS")
+		(uuid "afaead46-e689-4877-b085-31f35427e8e9")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TPS259470ARPW_VQFN10"
+		(at 0 2.05 0)
+		(layer "F.Fab")
+		(uuid "ce273e7c-17b4-4a3b-9851-dd440b098d13")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps25947.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "274322cd-9c5e-488a-ae83-19fbd7f2afa2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "2.7-V to 23-V, 28-mOhm, 5.5-A eFuse with true reverse-current blocking; TPS259470A auto-retry, adjustable OVLO and active current limit"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e29476e8-c73e-46a8-beef-1309d377f670")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Texas Instruments"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "47e9a4fb-4966-4578-bafa-fc82742ab8c1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "TPS259470ARPWR"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "adfb5233-39b9-4caa-8b6e-05ac863a025e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Package" "VQFN-HR-10 RPW0010A 2x2mm"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "38c376ce-23b8-4fdd-aae9-717f6a799e73")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_circle
+		(center -1.35 -1.15)
+		(end -1.25 -1.15)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "a66f0a5b-08ba-445f-97a2-0a4a72b22b45")
+	)
+	(fp_line
+		(start -1.45 -1.45)
+		(end 1.45 -1.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c666c12b-2f39-4ec9-8f99-b5ecec8c0d92")
+	)
+	(fp_line
+		(start -1.45 1.45)
+		(end -1.45 -1.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3e9f9e38-77f9-4c3a-98d4-2163d51d4154")
+	)
+	(fp_line
+		(start 1.45 -1.45)
+		(end 1.45 1.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b26a944c-ba4e-4746-8d66-ce94ba361fc3")
+	)
+	(fp_line
+		(start 1.45 1.45)
+		(end -1.45 1.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "fde15321-68fa-4645-ba7c-72c58e876c79")
+	)
+	(fp_line
+		(start -1 -1)
+		(end 1 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1cc56719-ea75-4c0e-9c3f-0da3d76b582e")
+	)
+	(fp_line
+		(start -1 1)
+		(end -1 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "25da1293-5586-4381-9488-cf64eb02ac13")
+	)
+	(fp_line
+		(start 1 -1)
+		(end 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0c9844c3-2fca-4443-8524-1e41f4661d47")
+	)
+	(fp_line
+		(start 1 1)
+		(end -1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0fc314f7-778f-4fe5-83a9-1f0cc398253a")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(uuid "12e80705-c2fe-4080-bf07-9c6daed6b651")
+		(effects
+			(font
+				(size 0.55 0.55)
+				(thickness 0.08)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.9 -0.7 90)
+		(size 0.3 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ee668087-c648-4702-985b-33d4cc89ef8c")
+	)
+	(pad "1" smd rect
+		(at -0.725 -1.025)
+		(size 0.25 0.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f3ad870b-925a-4ca7-adc8-1a48b162957b")
+	)
+	(pad "2" smd rect
+		(at -0.9 -0.225 90)
+		(size 0.25 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ad0fca32-9cbf-4b27-93d1-56cc38c59d2b")
+	)
+	(pad "3" smd rect
+		(at -0.9 0.225 90)
+		(size 0.25 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ffa4eb0b-b7e7-43b3-935d-75f03a898a9e")
+	)
+	(pad "4" smd rect
+		(at -0.9 0.7 90)
+		(size 0.3 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "bd2a7262-af84-4c3e-9d2a-1d63433aa901")
+	)
+	(pad "4" smd rect
+		(at -0.725 1.025)
+		(size 0.25 0.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c3f9cf14-1f2f-43a9-9b74-8903b52aaf2f")
+	)
+	(pad "5" smd rect
+		(at -0.25 0)
+		(size 0.3 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7daae738-83d8-44c4-a164-a35ad0c244d4")
+	)
+	(pad "6" smd rect
+		(at 0.25 0)
+		(size 0.3 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "05b6226e-bbcf-443e-a6c9-cb8c539ea829")
+	)
+	(pad "7" smd rect
+		(at 0.725 1.025)
+		(size 0.25 0.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "663d2baa-0222-414d-a4dd-91fe74e68d3d")
+	)
+	(pad "7" smd rect
+		(at 0.9 0.7 90)
+		(size 0.3 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e0f9486e-db96-4e23-9104-7b927bf90565")
+	)
+	(pad "8" smd rect
+		(at 0.9 0.225 90)
+		(size 0.25 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1f786c50-df96-493a-8e00-b8a9be08a37f")
+	)
+	(pad "9" smd rect
+		(at 0.9 -0.225 90)
+		(size 0.25 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3b91454e-9f3f-40dd-a1c7-9d0808e468c4")
+	)
+	(pad "10" smd rect
+		(at 0.725 -1.025)
+		(size 0.25 0.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d0f05c61-ae66-4600-a4ec-06577c5721ac")
+	)
+	(pad "10" smd rect
+		(at 0.9 -0.7 90)
+		(size 0.3 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "17e97c73-7ca7-436a-a817-a288d6adb67b")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/3d/TPS259470ARPWR.stp"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz -90 0 0))
+	)
+)

@@ -1,0 +1,252 @@
+{
+ "ilim": {
+  "default (no Rp>default)": {
+   "min": 0.5658877785051873,
+   "typ": 0.6337737205667404,
+   "max": 0.70342101318814
+  },
+  "1.5A (Q2 on)": {
+   "min": 1.1726480767167051,
+   "typ": 1.3125289705433882,
+   "max": 1.4560196714167473
+  },
+  "3.0A (Q3 on)": {
+   "min": 2.3474472601871885,
+   "typ": 2.627672930311747,
+   "max": 2.914309434932428
+  }
+ },
+ "ntc": {
+  "cold VLTF 73.25%": 1.0776731487698443,
+  "warm VHTF 48.25% (JEITA)": 39.703372278931106,
+  "hot cut-off VTCO 44.75%": 44.50051235274464,
+  "fixed_resistor_TS_pct": 58.93605731482624
+ },
+ "vout": {
+  "min": 4.991245268960342,
+  "nom": 5.117,
+  "max": 5.247232043456653
+ },
+ "uvlo": {
+  "min": 4.396997189714531,
+  "max": 4.670084350417443
+ },
+ "ovlo": {
+  "min": 5.538200555197156,
+  "max": 5.897813717027059,
+  "falling_max": 5.383018989094655
+ },
+ "efuse_ilim": {
+  "min": 3.268720621630305,
+  "max": 4.075098659969407
+ },
+ "boost_peak": {
+  "ilim_typ": 8.316666666666666,
+  "ilim_min": 7.016666666666667,
+  "points": [
+   {
+    "vin": 3.0,
+    "fsw_kHz": 592.7178682704294,
+    "iin": 5.8181818181818175,
+    "ripple_pp": 2.043025130208334,
+    "ipk": 6.839694383285984
+   },
+   {
+    "vin": 3.3,
+    "fsw_kHz": 597.609020636526,
+    "iin": 5.289256198347108,
+    "ripple_pp": 1.9916606575520834,
+    "ipk": 6.285086527123149
+   },
+   {
+    "vin": 3.7,
+    "fsw_kHz": 602.9883778064424,
+    "iin": 4.717444717444717,
+    "ripple_pp": 1.8616047721354168,
+    "ipk": 5.648247103512426
+   },
+   {
+    "vin": 4.2,
+    "fsw_kHz": 608.3667814355429,
+    "iin": 4.1558441558441555,
+    "ripple_pp": 1.600083255208333,
+    "ipk": 4.955885783448322
+   }
+  ]
+ },
+ "efficiency": {
+  "boost_3v7": {
+   "0.5A": 0.9410114763980632,
+   "1.0A": 0.9434470446004051,
+   "2.0A": 0.9227194799832971,
+   "3.0A": 0.8976068431284296
+  }
+ },
+ "battery_current_worst_A": 5.9390319882838085,
+ "runtime_minutes": {
+  "idle 0.45A": {
+   "2000mAh": 164.0,
+   "3000mAh": 246.0,
+   "5000mAh": 410.0,
+   "10000mAh": 820.0
+  },
+  "typical 0.9A": {
+   "2000mAh": 82.0,
+   "3000mAh": 124.0,
+   "5000mAh": 206.0,
+   "10000mAh": 412.0
+  },
+  "full load 2.0A": {
+   "2000mAh": 36.0,
+   "3000mAh": 54.0,
+   "5000mAh": 91.0,
+   "10000mAh": 181.0
+  }
+ },
+ "charge": {
+  "idle 0.45A": {
+   "charge_current_A": 2.05,
+   "hours_for_3000mAh": 1.8
+  },
+  "typical 0.9A": {
+   "charge_current_A": 1.92,
+   "hours_for_3000mAh": 1.9
+  },
+  "full load 2.0A": {
+   "charge_current_A": 0.34,
+   "hours_for_3000mAh": 10.6
+  }
+ },
+ "i2c_rise_ns": {
+  "local": 205.0466,
+  "pi_side": 223.68720000000005
+ },
+ "standby_current_uA": {
+  "items": {
+   "MCP1700": 1.6,
+   "ATtiny1617_powerdown_PIT": 1.5,
+   "PCF85063A": 0.25,
+   "MAX17048_active": 23.0,
+   "BQ25895_batt_only": 33.0,
+   "VBAT_divider": 4.04,
+   "BTN_pullup": 3.3,
+   "ALERT_pullups_idle": 0.0,
+   "TPS61088_shutdown": 2.0,
+   "eFuse_off_UVLO_divider": 0.0
+  },
+  "total": 68.7,
+  "days_3000mAh": 1820.0
+ },
+ "checks": [
+  {
+   "check": "ILIM default (no Rp>default)",
+   "ok": true,
+   "detail": "0.57..0.70 A (allowed 0.5..0.9)"
+  },
+  {
+   "check": "ILIM 1.5A (Q2 on)",
+   "ok": true,
+   "detail": "1.17..1.46 A (allowed 1.0..1.5)"
+  },
+  {
+   "check": "ILIM 3.0A (Q3 on)",
+   "ok": true,
+   "detail": "2.35..2.91 A (allowed 2.0..3.0)"
+  },
+  {
+   "check": "NTC cold threshold",
+   "ok": true,
+   "detail": "1.1 C"
+  },
+  {
+   "check": "NTC warm (JEITA) threshold",
+   "ok": true,
+   "detail": "39.7 C"
+  },
+  {
+   "check": "NTC hot cut-off (datasheet design 45C)",
+   "ok": true,
+   "detail": "44.5 C"
+  },
+  {
+   "check": "JP1 fixed 10k inside window",
+   "ok": true,
+   "detail": "TS = 58.9 % REGN"
+  },
+  {
+   "check": "Open NTC blocks charging",
+   "ok": true,
+   "detail": "TS = 85.2 % REGN (> cold)"
+  },
+  {
+   "check": "Vout within 4.85-5.25V (USB 5V supply range)",
+   "ok": true,
+   "detail": "4.991..5.247 V"
+  },
+  {
+   "check": "OVLO never trips at max Vout + 150mV transient",
+   "ok": true,
+   "detail": "OVLO min 5.54 V"
+  },
+  {
+   "check": "UVLO below min Vout - 300mV transient",
+   "ok": true,
+   "detail": "UVLO max 4.67 V"
+  },
+  {
+   "check": "UVLO above boost pass-through (VIN max 4.4V - 0.3V)",
+   "ok": true,
+   "detail": "UVLO min 4.40 V"
+  },
+  {
+   "check": "eFuse limit covers 3A load",
+   "ok": true,
+   "detail": "3.27..4.08 A"
+  },
+  {
+   "check": "eFuse RILM >= 750R (UL2367 range)",
+   "ok": true,
+   "detail": "909 ohm"
+  },
+  {
+   "check": "Boost Ipk @3.0V/3A below min current limit",
+   "ok": true,
+   "detail": "Ipk 6.84 A < Ilim_min 7.02 A"
+  },
+  {
+   "check": "Inductor Isat (XGL6030-122 ~ 11A) above max limit",
+   "ok": true,
+   "detail": "max limit 9.6 A"
+  },
+  {
+   "check": "Battery connector XT30 (15A cont) > worst battery current",
+   "ok": true,
+   "detail": "5.9 A"
+  },
+  {
+   "check": "Battery fuse 10A > worst battery current x1.4",
+   "ok": true,
+   "detail": "5.9 A x1.4 = 8.3 A"
+  },
+  {
+   "check": "BQ25895 BATFET discharge (< 9A OCP)",
+   "ok": true,
+   "detail": "5.9 A"
+  },
+  {
+   "check": "Pi full load sustainable from 5V/3A USB-C without draining battery",
+   "ok": true,
+   "detail": "11.0 W needed vs 12.2 W available"
+  },
+  {
+   "check": "I2C rise time < 300ns (400kHz fast mode)",
+   "ok": true,
+   "detail": "local 205 ns, Pi side 224 ns"
+  },
+  {
+   "check": "Standby drain (Pi off) < 100 uA",
+   "ok": true,
+   "detail": "68.7 uA -> 1820 days on 3000mAh"
+  }
+ ]
+}

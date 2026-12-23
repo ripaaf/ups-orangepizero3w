@@ -1,0 +1,10 @@
+build/*.exe
+build/route_in.txt
+build/route_out.txt
+build/route.json
+build/geo.*
+build/copper.json
+sim/*.exe
+__pycache__/
+*.kicad_prl
+*-backups/

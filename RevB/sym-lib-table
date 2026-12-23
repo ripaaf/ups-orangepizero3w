@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "UPS_RevB")(type "KiCad")(uri "${KIPRJMOD}/lib/UPS_RevB.kicad_sym")(options "")(descr "Rev B custom ICs"))
+)

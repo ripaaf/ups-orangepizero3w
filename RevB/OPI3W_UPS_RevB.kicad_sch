@@ -1,0 +1,284 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "59d80580-f874-5b1b-b3c9-c378e2ea9fe5")
+	(paper "A3")
+	(title_block
+		(title "OrangePi Zero 3W UPS - Top level")
+		(date "2026-12-11")
+		(rev "B")
+		(company "ups-orangepizero3w")
+		(comment 1 "Generated from tools/design.py - edit the design file, then re-run tools/gen_sch.py")
+	)
+	(lib_symbols)
+	(sheet
+		(at 30.48 50.8)
+		(size 101.6 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1999b0d7-0007-567d-994f-dc84143c9077")
+		(property "Sheetname" "USB-C Input & Protection"
+			(at 30.48 50.0884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "input.kicad_sch"
+			(at 30.48 102.1884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "OPI3W_UPS_RevB"
+				(path "/59d80580-f874-5b1b-b3c9-c378e2ea9fe5"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 157.48 50.8)
+		(size 101.6 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a789ad8a-0f86-5312-bb16-43b1300bd802")
+		(property "Sheetname" "Charger & Power Path (BQ25895)"
+			(at 157.48 50.0884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "charger.kicad_sch"
+			(at 157.48 102.1884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "OPI3W_UPS_RevB"
+				(path "/59d80580-f874-5b1b-b3c9-c378e2ea9fe5"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 284.48 50.8)
+		(size 101.6 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e20f0362-ad96-5248-987d-3a628acadc8e")
+		(property "Sheetname" "Battery, Fuel Gauge & Fuse"
+			(at 284.48 50.0884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "battery.kicad_sch"
+			(at 284.48 102.1884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "OPI3W_UPS_RevB"
+				(path "/59d80580-f874-5b1b-b3c9-c378e2ea9fe5"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30.48 127)
+		(size 101.6 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "21d930c0-e07c-5a04-8f0f-d218aa3ca19c")
+		(property "Sheetname" "5V Boost & Output eFuse"
+			(at 30.48 126.2884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "boost.kicad_sch"
+			(at 30.48 178.3884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "OPI3W_UPS_RevB"
+				(path "/59d80580-f874-5b1b-b3c9-c378e2ea9fe5"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 157.48 127)
+		(size 101.6 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "cb7ef454-12d9-5c84-b0c6-fae095dee613")
+		(property "Sheetname" "Supervisor MCU, RTC & I2C Isolation"
+			(at 157.48 126.2884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 157.48 178.3884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "OPI3W_UPS_RevB"
+				(path "/59d80580-f874-5b1b-b3c9-c378e2ea9fe5"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 284.48 127)
+		(size 101.6 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4d100f0b-8bca-517a-8064-20314e647f37")
+		(property "Sheetname" "Orange Pi 40-pin Header, Connectors & Test Points"
+			(at 284.48 126.2884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "header.kicad_sch"
+			(at 284.48 178.3884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "OPI3W_UPS_RevB"
+				(path "/59d80580-f874-5b1b-b3c9-c378e2ea9fe5"
+					(page "7")
+				)
+			)
+		)
+	)
+	(text "OrangePi Zero 3W UPS - Rev B\n\nPower: USB-C 5V/3A -> STUSB4500L + PMOS -> BQ25895 (NVDC, 1S charger) -> SYS -> TPS61088 boost 5.12V\n       -> TPS259470A eFuse -> Orange Pi 5V (header pins 2/4) + aux JST.  Online topology: no switchover gap.\nSupervisor: ATtiny1617 (button, LEDs, auto power-on, safe shutdown handshake, watchdog, RTC wake).\nMonitoring: MAX17048 fuel gauge, BQ25895 ADC, eFuse IMON, RTC PCF85063A - all reachable from the Pi over I2C."
+		(exclude_from_sim no)
+		(at 30.48 210 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+			(justify left top)
+		)
+		(uuid "86080bad-fa6c-5c27-9860-ec2fce2f03e5")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
